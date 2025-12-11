@@ -42,6 +42,7 @@ if(isset($_SESSION['admin_id'])) {
         </div>
     </nav>
     
+    
     <div class="container">
         <div class="card" style="max-width: 400px; margin: 100px auto;">
             <h2>Admin Login</h2>

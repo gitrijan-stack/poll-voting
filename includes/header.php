@@ -19,7 +19,7 @@ if (session_status() == PHP_SESSION_NONE) {
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <a href="../admin/index.php">
+                <a href="index.php">
                     <i class="fas fa-vote-yea"></i> BCA Voting System
                 </a>
             </div>

@@ -13,7 +13,6 @@ $total_users = $pdo->query("SELECT COUNT(*) FROM users")->fetchColumn();
 
 <div class="welcome-header">
     <h1>Welcome to BCA Voting System</h1>
-    <p>A secure and modern online voting platform</p>
 </div>
 
 <div class="stats-grid">

@@ -92,6 +92,8 @@ $polls = $stmt->fetchAll(PDO::FETCH_ASSOC);
     <button onclick="document.getElementById('createPollModal').style.display='block'" class="btn">Create New Poll</button>
 </div>
 
+
+
 <div class="card">
     <h3>Existing Polls</h3>
     <?php if($polls): ?>
@@ -161,9 +163,7 @@ $polls = $stmt->fetchAll(PDO::FETCH_ASSOC);
             <div class="form-group">
                 <label>Status:</label>
                 <select name="status" required>
-                    <option value="inactive">Inactive</option>
                     <option value="active">Active</option>
-                    <option value="completed">Completed</option>
                 </select>
             </div>
             
